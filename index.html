@@ -26,46 +26,34 @@
 
             <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
 
-    <span class="brand-icon">
-        <svg viewBox="0 0 100 80" xmlns="http://www.w3.org/2000/svg">
+                <span class="brand-icon">
+                    <svg viewBox="0 0 100 80" xmlns="http://www.w3.org/2000/svg">
 
-            <!-- Z and G initials -->
-            <text x="5" y="58"
-                  font-family="Georgia, serif"
-                  font-size="58"
-                  font-weight="bold"
-                  fill="#713F32">Z</text>
+                        <!-- Z and G initials -->
+                        <text x="5" y="58" font-family="Georgia, serif" font-size="58" font-weight="bold"
+                            fill="#713F32">Z</text>
 
-            <text x="37" y="65"
-                  font-family="Georgia, serif"
-                  font-size="55"
-                  font-weight="bold"
-                  fill="#C66B45">G</text>
+                        <text x="37" y="65" font-family="Georgia, serif" font-size="55" font-weight="bold"
+                            fill="#C66B45">G</text>
 
-            <!-- Orange orbit -->
-            <path d="M12 65 C25 5, 82 0, 91 25"
-                  fill="none"
-                  stroke="#D99A55"
-                  stroke-width="5"
-                  stroke-linecap="round"/>
+                        <!-- Orange orbit -->
+                        <path d="M12 65 C25 5, 82 0, 91 25" fill="none" stroke="#D99A55" stroke-width="5"
+                            stroke-linecap="round" />
 
-            <path d="M5 69 C40 82, 75 72, 91 35"
-                  fill="none"
-                  stroke="#C66B45"
-                  stroke-width="3"
-                  stroke-linecap="round"/>
+                        <path d="M5 69 C40 82, 75 72, 91 35" fill="none" stroke="#C66B45" stroke-width="3"
+                            stroke-linecap="round" />
 
-            <!-- Small accent -->
-            <circle cx="88" cy="17" r="4" fill="#D99A55"/>
+                        <!-- Small accent -->
+                        <circle cx="88" cy="17" r="4" fill="#D99A55" />
 
-        </svg>
-    </span>
+                    </svg>
+                </span>
 
-    <span class="brand-name">
-        Zemen <span class="brand-surname">Girmay</span>
-    </span>
+                <span class="brand-name">
+                    Zemen <span class="brand-surname">Girmay</span>
+                </span>
 
-</a>
+            </a>
 
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu"
                 aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
@@ -100,7 +88,14 @@
 
                 </ul>
 
+
+                <button id="themeToggle" class="btn btn-outline-dark ms-lg-3">
+                    🌙 Dark Mode
+                </button>
+
             </div>
+
+        </div>
 
         </div>
 
@@ -460,7 +455,7 @@
                                 Send Message
                             </button>
 
-                            <p id="successMessage" class="success-message"></p>
+                            <p id="formFeedback" class="form-feedback" role="alert"></p>
 
                         </form>
 

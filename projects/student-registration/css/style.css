@@ -1,0 +1,131 @@
+/* GENERAL STYLING */
+
+body {
+    background: linear-gradient(135deg, #14243a, #243b55);
+    font-family: Arial, sans-serif;
+    color: #172033;
+    min-height: 100vh;
+}
+
+/* REGISTRATION CARD */
+
+.registration-card {
+    background-color: #ffffff;
+    max-width: 750px;
+    margin: auto;
+    padding: 40px;
+    border-radius: 18px;
+    border-top: 7px solid #f28c28;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
+}
+
+/* MAIN HEADING */
+
+.registration-card h1 {
+    color: #14243a;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.registration-card p {
+    color: #64748b;
+}
+
+/* SECTION HEADINGS */
+
+.registration-card h4 {
+    color: #14243a;
+    font-weight: bold;
+    margin-top: 25px;
+    margin-bottom: 20px;
+    border-left: 5px solid #f28c28;
+    padding-left: 12px;
+}
+
+/* LABELS */
+
+.form-label {
+    font-weight: 600;
+    color: #243b55;
+}
+
+/* INPUTS */
+
+.form-control,
+.form-select {
+    border: 1px solid #aab7c7;
+    border-radius: 8px;
+    padding: 11px;
+    background-color: #f8fafc;
+    color: #172033;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #f28c28;
+    box-shadow: 0 0 0 3px rgba(242, 140, 40, 0.2);
+    background-color: #ffffff;
+}
+
+/* CHECKBOXES AND RADIO BUTTONS */
+
+.form-check {
+    margin-bottom: 8px;
+}
+
+.form-check-input:checked {
+    background-color: #f28c28;
+    border-color: #f28c28;
+}
+
+.form-check-input:focus {
+    border-color: #f28c28;
+    box-shadow: 0 0 0 3px rgba(242, 140, 40, 0.2);
+}
+
+/* DIVIDER */
+
+hr {
+    border-color: #d8e0e9;
+    margin: 30px 0;
+}
+
+/* SUBMIT BUTTON */
+
+.btn-primary {
+    background-color: #f28c28;
+    border: none;
+    border-radius: 8px;
+    padding: 13px;
+    font-weight: bold;
+    color: #14243a;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #d96f0b;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* SUCCESS MESSAGE */
+
+.alert-success {
+    background-color: #e0f2e9;
+    color: #14532d;
+    border: 1px solid #86c7a1;
+    border-radius: 8px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 576px) {
+    .registration-card {
+        padding: 22px;
+    }
+
+    .registration-card h1 {
+        font-size: 25px;
+    }
+}

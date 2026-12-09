@@ -1,0 +1,114 @@
+/* GENERAL STYLING */
+
+body {
+    background-color: #f5f0e6;
+    font-family: Georgia, serif;
+    color: #263b32;
+    min-height: 100vh;
+}
+
+/* PAGE HEADING */
+
+h1 {
+    color: #234b3c;
+    font-weight: bold;
+    font-size: 38px;
+}
+
+.container > .text-center p {
+    color: #89785e;
+    font-size: 17px;
+}
+
+/* CARDS */
+
+.card {
+    background-color: #fffdf7;
+    border: 1px solid #e5dac5;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(55, 65, 45, 0.09);
+}
+
+/* CARD HEADINGS */
+
+.card h3 {
+    color: #315d48;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* FORM LABELS */
+
+.form-label {
+    font-weight: bold;
+    color: #405b4a;
+}
+
+/* INPUTS */
+
+.form-control,
+.form-select {
+    border: 1px solid #d8cbb5;
+    border-radius: 9px;
+    padding: 11px;
+    background-color: #fffefa;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #b28a43;
+    box-shadow: 0 0 0 3px rgba(178, 138, 67, 0.15);
+}
+
+/* BUTTON */
+
+.btn-primary {
+    background-color: #315d48;
+    border: none;
+    border-radius: 9px;
+    padding: 11px 25px;
+    font-weight: bold;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #234333;
+}
+
+/* TABLE */
+
+.table {
+    vertical-align: middle;
+}
+
+.table thead th {
+    background-color: #e9dfca;
+    color: #315d48;
+    padding: 14px;
+}
+
+.table tbody td {
+    padding: 14px;
+    color: #465449;
+}
+
+/* EMPTY MESSAGE */
+
+#emptyMessage {
+    color: #99876c;
+    text-align: center;
+    margin-top: 15px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 576px) {
+    .container {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+}
