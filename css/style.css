@@ -654,12 +654,12 @@ body.dark-mode #themeToggle {
 }
 
 .project-number {
-    background-color: linear-gradient(135, #a94f25 #d98250;)
+    background: linear-gradient(135deg, #A94F25, #D98250);
     color: white;
-    text-align: center;
-    padding: 20px;
     font-size: 28px;
     font-weight: bold;
+    padding: 20px;
+    text-align: center;
 }
 
 .project-card .card-body {
