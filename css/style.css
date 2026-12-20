@@ -37,6 +37,7 @@ body {
 .navbar-nav .nav-item:nth-child(5) .nav-link {
     color: #B94D65 !important;
 }
+
 /* my ZG BRAND LOGO */
 
 .brand-icon {
@@ -83,6 +84,7 @@ body {
         font-size: 20px;
     }
 }
+
 /* HOVER EFFECT */
 
 .nav-link:hover {
@@ -165,6 +167,7 @@ body {
     color: white;
     transform: translateY(-3px);
 }
+
 .profile-photo {
     width: 370px;
     height: 370px;
@@ -307,6 +310,7 @@ body {
     box-shadow: 0 5px 18px rgba(73, 53, 45, 0.12);
     transition: 0.3s ease;
 }
+
 .project-card:hover {
     transform: translateY(-8px);
     box-shadow: 0 12px 25px rgba(73, 53, 45, 0.2);
@@ -452,6 +456,7 @@ body {
         width: 100%;
     }
 }
+
 /* FOOTER SECTION */
 
 .footer-section {
@@ -542,6 +547,7 @@ body {
         font-size: 24px;
     }
 }
+
 /* PERSONAL LOGO */
 
 .brand-logo {
@@ -590,6 +596,7 @@ body {
         padding: 20px;
     }
 }
+
 /* DARK MODE */
 
 body.dark-mode {
@@ -613,10 +620,12 @@ body.dark-mode footer {
     background-color: #49352D;
     color: #FFF8F0;
 }
+
 body.dark-mode #themeToggle {
     color: #FFF8F0;
     border-color: #FFF8F0;
 }
+
 /* CONTACT FORM FEEDBACK */
 
 .form-feedback {
@@ -630,6 +639,16 @@ body.dark-mode #themeToggle {
 
 .form-feedback.success {
     color: #198754;
+}
+
+.project-image {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    object-position: center;
+    background-color: #a65f32;
+    background: linear-gradient(135deg, #713F32, #C66B45);
+
 }
 .project-image {
     width: 100%;
@@ -654,17 +673,12 @@ body.dark-mode #themeToggle {
 }
 
 .project-number {
-    background: linear-gradient(
-        135deg,
-        #713F32 0%,
-        #94543A 45%,
-        #B96B49 100%
-    );
+    background-color: #a94f25;
     color: white;
+    text-align: center;
+    padding: 20px;
     font-size: 28px;
     font-weight: bold;
-    padding: 20px;
-    text-align: center;
 }
 
 .project-card .card-body {
@@ -691,4 +705,17 @@ body.dark-mode #themeToggle {
 .project-card .btn {
     border-radius: 25px;
     padding: 9px 20px;
+}
+.project-number {
+    background: linear-gradient(
+        135deg,
+        #713F32 0%,
+        #94543A 45%,
+        #B96B49 100%
+    );
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    padding: 20px;
+    text-align: center;
 }
