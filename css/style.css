@@ -638,3 +638,52 @@ body.dark-mode #themeToggle {
     object-position: center;
     background-color: #FFF8F0;
 }
+/* Projects Section */
+
+.projects-heading {
+    margin-bottom: 25px;
+}
+
+.project-card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    height: auto;
+    background-color: #fff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.project-number {
+    background-color: #a94f25;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.project-card .card-body {
+    padding: 20px;
+}
+
+.project-card .card-title {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.project-card .card-text {
+    line-height: 1.7;
+    color: #666;
+}
+
+.project-tech {
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 18px;
+}
+
+.project-card .btn {
+    border-radius: 25px;
+    padding: 9px 20px;
+}
