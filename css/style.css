@@ -654,7 +654,7 @@ body.dark-mode #themeToggle {
 }
 
 .project-number {
-    background-color: #a94f25;
+    background-color: linear-gradient(135, #a94f25 #d98250;)
     color: white;
     text-align: center;
     padding: 20px;
